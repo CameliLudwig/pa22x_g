@@ -1,0 +1,18 @@
+{
+    "physical_model": {
+        "mp": [2.2e-14, 0.000257, 1496.7, 4178.5, 0.000903, 997.04, 298.0, 0.5952],
+        "pp": [0.0806, 4.8e-6, 5260.0, 829.0, 3.0e10, 2715.0, 68.2],
+        "ip": [1.0e-6, 0.0001, 100.0, 25.0, 20.0, 1.0],
+        "cp": [1.0, 0.0],
+        "cv": 0.01,
+        "gamma_default": 20.0
+    },
+    "detection": {
+        "sample_width_mm": 10.0,
+        "spec_fmin": 2.0,
+        "spec_fmax": 40.0,
+        "sampling_rate_mhz": 100.0,
+        "detection_interval_sec": 10,
+        "ema_smoothing_window": 10
+    }
+}

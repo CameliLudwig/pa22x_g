@@ -1,0 +1,35 @@
+# ---- Qt / qmake 生成物（由 uic / moc / rcc 产生，不要提交）----
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+*.o
+*.obj
+*.png
+*.txt
+*.bin.bak
+
+# ---- 构建目录与产物 ----
+build/
+build-*/
+debug/
+release/
+*.exe
+*.dll
+
+# ---- IDE / 本机配置 ----
+.vscode/
+images/
+mtld/
+myinverse/
+qcustomplot/
+QXlsx/
+test/
+tools/
+*.pro.user
+.qmake.stash
+Makefile
+Makefile.*
+object_script.*
+.omc/
+_short/
